@@ -125,6 +125,14 @@ They appear only when the story calls for them, and Bailey is always the focus. 
 - **History:** not yet on-page. He appears only when the story calls for him.
 - **Story potential:** Bailey's first visit to the golf-course house.
 
+### The Sandhill Cranes
+- **Look:** a family of tall gray sandhill cranes with red caps, long legs and long beaks: two tall adults and one young crane, just Bailey's size.
+- **Personality:** the adults are calm and watchful; the young crane is shy and curious. They trumpet at dawn.
+- **With Bailey:** new fairway neighbors. Bailey is learning to be calm and gentle around them — no chasing wildlife.
+- **Home:** the golf course fairway.
+- **History:** first on-page Nov 28, 2026 ("The Giants on the Golf Course — A Call at Dawn"): Bailey hears their dawn trumpet from bed, meets them on the fairway with Daniel and the Toy Gator, and goes eye to eye with the young crane.
+- **Story potential:** the young crane follows Bailey; a gentle walk together; the cranes trumpet goodnight.
+
 ## Antagonists — the troublemakers of Bailey's world
 
 ### The Vacuum (Vacuum Monster)
